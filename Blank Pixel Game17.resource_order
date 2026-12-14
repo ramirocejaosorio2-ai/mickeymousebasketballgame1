@@ -1,0 +1,11 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_mouse","order":1,"path":"objects/obj_mouse/obj_mouse.yy",},
+    {"name":"bbp","order":7,"path":"sounds/bbp/bbp.yy",},
+    {"name":"spr_bbp","order":4,"path":"sprites/spr_bbp/spr_bbp.yy",},
+    {"name":"spr_mouse","order":2,"path":"sprites/spr_mouse/spr_mouse.yy",},
+    {"name":"spr_pump","order":5,"path":"sprites/spr_pump/spr_pump.yy",},
+    {"name":"spr_reset","order":6,"path":"sprites/spr_reset/spr_reset.yy",},
+  ],
+}
